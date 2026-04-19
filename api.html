@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeAPI</title>
+    <link rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: auto;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            width: 70%;
+        }
+
+        button {
+            padding: 5px;
+            background: #fa6d79e1;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card {
+            background: white;
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 150px;
+        }
+
+        #historial {
+            list-style-type: none;
+            padding: 15px;
+            background: #cae8f1;
+            color: #000000;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 style="text-shadow: 2px 2px 4px rgba(250, 219, 18, 0.5);" color="#b3a454">Buscar Pokémon</h1>
+
+        <input type="text" id="inputPokemon" placeholder="Ej: pikachu">
+        <button id="btnBuscar">Buscar</button>
+
+        <div id="resultado"></div>
+
+        <h2 style="text-shadow: 2px 2px 4px rgba(248, 222, 53, 0.553);" color="#b3a454">Historial</h2>
+        <ul id="historial"></ul>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>

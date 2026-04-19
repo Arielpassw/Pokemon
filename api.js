@@ -18,7 +18,6 @@ export function obtenerPokemon(nombreId) {
     });
 }
 
-
 // FUNCIÓN CON ASYNC / AWAIT
 
 export async function buscarPokemon(nombreId) {
